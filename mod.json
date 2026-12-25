@@ -1,6 +1,6 @@
 {
-  "geode": "5.0.1",
-  "gd": {"android": "2.2081", "win": "2.2081", "mac": "2.2081", "ios": "2.2081"},
+  "geode": "6.1.0",
+  "gd": {"ios": "2.2091"},
   "version": "v1.2.0",
   "id": "nytelyte.wave_trail_draw_fix",
   "name": "Wave Trail Draw Fix",
